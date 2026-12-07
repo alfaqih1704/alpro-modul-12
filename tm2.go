@@ -10,3 +10,4 @@ jumlahBadai++
 totalDurasi += durasi
 fmt.Scan(&status, &durasi)
 }
+}
